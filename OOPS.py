@@ -1,17 +1,28 @@
-class person:
-    dept = "IT"
-    def __init__(self,name,age,id):
-        self.name = name
-        self.age = age
-        self.id = id
+# class person:
+#     dept = "IT"
+#     def __init__(self,name,age,id):
+#         self.name = name
+#         self.age = age
+#         self.id = id
+#
+#     def  getId(self):
+#         return self.id
+#
+# p1 = person("Pranav",20,13)
+#
+# print(p1.name)
+# print(p1.age)
+#
+# print(p1.getId())
+# print(p1.dept)
+#
+class circle:
+    def __init__(self,radius):
+        self.radius = radius
 
-    def  getId(self):
-        return self.id
+    def GetArea(self):
+        return 3.14 * (self.radius * self.radius)
 
-p1 = person("Pranav",20,13)
+A1 = circle(4)
 
-print(p1.name)
-print(p1.age)
-
-print(p1.getId())
-print(p1.dept)
+print("Area is:",A1.GetArea())
