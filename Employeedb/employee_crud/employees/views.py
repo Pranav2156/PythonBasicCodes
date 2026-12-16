@@ -17,27 +17,27 @@ class EmployeeListView(ListView):
 
 class EmployeeCreateView(CreateView):
     model = Employee
-    friends = [
+    fields = [
         'name',
         'email',
         'department',
         'salary',
     ]
     template_name = 'employees/employee_form.html'
-    success_url = reverse_lazy('employees_list')
+    success_url = reverse_lazy('employee_list')
 
 class EmployeeUpdateView(UpdateView):
     model = Employee
-    friends = [
+    fields = [
         'name',
         'email',
         'department',
         'salary',
     ]
     template_name = 'employees/employee_form.html'
-    success_url = reverse_lazy('employees_list')
+    success_url = reverse_lazy('employee_list')
 
 class EmployeeDeleteView(DeleteView):
     model = Employee
     template_name = 'employees/employee_form.html'
-    success_url = reverse_lazy('employees_list')
+    success_url = reverse_lazy('employee_list')

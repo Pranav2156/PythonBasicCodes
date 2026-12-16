@@ -37,7 +37,8 @@ INSTALLED_APPS = [
     'django.contrib.sessions',
     'django.contrib.messages',
     'django.contrib.staticfiles',
-    'employees'
+    'employees',
+    'rest_framework'
 ]
 
 MIDDLEWARE = [
@@ -78,8 +79,8 @@ DATABASES = {
         'ENGINE': 'django.db.backends.mysql',
         'NAME': 'employeedb',
         'HOST': 'localhost',
-        'PASSWORD': 'password',
         'USER': 'root',
+        'PASSWORD': 'password',
         'PORT': '3306',
     }
 }
