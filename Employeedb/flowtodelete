@@ -1,0 +1,14 @@
+Rewuest flow - 
+Browser
+   ↓
+URL
+   ↓
+Class Based View
+   ↓
+Form / ORM
+   ↓
+MySQL Database
+   ↓
+Template
+   ↓
+Response
