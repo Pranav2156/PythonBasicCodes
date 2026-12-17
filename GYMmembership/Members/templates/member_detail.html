@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %}Member Details{% endblock %}
+
+{% block content %}
+    <div class="header">
+        <h2>Member Details</h2>
+    </div>
+    <p class="detail-item"><span class="detail-label">Name:</span> {{ object.name }}</p>
+    <p class="detail-item"><span class="detail-label">Age:</span> {{ object.age }}</p>
+    <p class="detail-item"><span class="detail-label">City:</span> {{ object.city }}</p>
+    <p class="detail-item"><span class="detail-label">Membership:</span> {{ object.membership }}</p>
+    <div class="actions">
+        <a class="btn btn-secondary" href="{% url 'member_list' %}">Back</a>
+    </div>
+{% endblock %}

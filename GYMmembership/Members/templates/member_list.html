@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+
+{% block title %}Gym Members{% endblock %}
+
+{% block content %}
+    <div class="header">
+        <h2>Member List</h2>
+        <a class="btn btn-primary" href="{% url 'member_add' %}">Add Member</a>
+    </div>
+    {% for member in members %}
+        <div class="member-row">
+            <a class="member-link" href="{% url 'member_detail' member.id %}">{{ member.name }}</a>
+            <span class="badge">{{ member.membership }}</span>
+        </div>
+    {% empty %}
+        <p class="empty">No members found.</p>
+    {% endfor %}
+{% endblock %}

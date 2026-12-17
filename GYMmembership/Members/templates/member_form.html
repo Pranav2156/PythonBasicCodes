@@ -1,0 +1,17 @@
+{% extends 'base.html' %}
+
+{% block title %}Add Member{% endblock %}
+
+{% block content %}
+    <div class="header">
+        <h2>Add Member</h2>
+    </div>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <div class="actions">
+            <button class="btn btn-primary" type="submit">Save</button>
+            <a class="btn btn-secondary" href="{% url 'member_list' %}">Back</a>
+        </div>
+    </form>
+{% endblock %}
