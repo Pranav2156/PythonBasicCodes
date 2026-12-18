@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}Item Details{% endblock %}
+
+{% block content %}
+    <div class="header">
+        <h2>Item Details</h2>
+    </div>
+    <p class="detail-item"><span class="detail-label">Item Name:</span> {{ object.item_name }}</p>
+    <p class="detail-item"><span class="detail-label">Type:</span> {{ object.item_type }}</p>
+    <p class="detail-item"><span class="detail-label">Price:</span> {{ object.price }}</p>
+    <div class="actions">
+        <a class="btn btn-secondary" href="{% url 'item_list' %}">Back</a>
+    </div>
+{% endblock %}
